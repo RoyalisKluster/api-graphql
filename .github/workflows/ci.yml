@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descargar código
-        uses: actions/checkout@4}
+        uses: actions/checkout@4
 
       - name: Configurar NodeJs
         uses: actions/setup-node@v4
