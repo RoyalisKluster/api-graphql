@@ -1,4 +1,4 @@
-name Ci - API GRAPHQL
+name: Ci - API GRAPHQL
 
 on:
   push:
